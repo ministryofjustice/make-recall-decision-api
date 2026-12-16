@@ -99,7 +99,7 @@ dependencies {
   implementation("org.flywaydb:flyway-database-postgresql")
   implementation("org.postgresql:postgresql:42.7.15")
 
-  implementation("io.sentry:sentry-spring-boot-4:8.53.0")
+  implementation("io.sentry:sentry-spring-boot-4:8.67.0")
   implementation("io.sentry:sentry-logback:8.53.0")
 
   // OpenAPI dependencies
